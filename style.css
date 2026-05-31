@@ -1,0 +1,209 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: hsl(185, 41%, 84%);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-family: 'Space Mono', monospace;
+}
+
+.logo {
+    margin: 3rem 0 2rem;
+}
+
+.card {
+    width: 100%;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 25px 25px 0 0;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.calculator {
+    margin-bottom: 2rem;
+}
+
+.tip{
+    color: hsl(186, 14%, 43%);
+    margin-bottom: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.no-zero.active {
+    color: red;
+    display: flex;
+}
+
+.no-zero {
+    display: none;
+}
+
+.num-of-people.active {
+    border-color: red;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.bill-input,
+.num-of-people {
+    width: 100%;
+    height: 48px;
+    padding: 0px 1rem;
+    font-size: 24px;
+    background-color: hsl(189, 47%, 97%);
+    border-radius: 5px;
+    text-align: right;
+    font-family: inherit;
+    font-weight: 700;
+    color: hsl(183, 100%, 15%);
+}
+
+.doller-icon,
+.icon-person {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.btn,
+.custom {
+    height: 48px;
+    font-size: 24px;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+    width: 100%;
+}
+
+.btn {
+    background-color: hsl(183, 100%, 15%);
+    color: white;
+    border: none;
+}
+
+.custom {
+    color: hsl(184, 14%, 56%);
+    text-align: center;
+    color: hsl(183, 100%, 15%);
+}
+
+.btn:hover,.reset:hover {
+    background-color: hsl(172, 68%, 63%);
+    color: hsl(183, 100%, 15%);
+}
+
+.bill-input,
+.num-of-people,
+.custom {
+    border: 2px solid transparent;
+}
+
+.custom:hover,
+.bill-input:hover,
+.num-of-people:hover,
+.bill-input:focus,
+.num-of-people:focus,
+.custom:focus {
+    outline: none;
+    border-color: hsl(172, 68%, 63%);
+}
+
+.custom:focus {
+    text-align: right;
+}
+
+.result {
+  background-color: hsl(183, 100%, 15%);
+  border-radius: 15px;
+  padding: 1.5rem;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.label {
+  color: white;
+}
+
+.person {
+  color: hsl(184, 14%, 56%);
+  font-size: 13px;
+}
+
+.amount-value {
+  color: hsl(172, 67%, 45%);
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.reset {
+  width: 100%;
+  height: 48px;
+  border: none;
+  border-radius: 5px;
+  background-color: hsl(172, 67%, 45%);
+  color: hsl(183, 100%, 15%);
+  font-family: inherit;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 24px;
+}
+
+
+@media(min-width: 768px){
+    body {
+        justify-content: center;
+        padding: 2rem;
+    }
+
+    .logo {
+        margin: 5rem 0;
+    }
+
+    .card {
+        max-width: 920px;
+        display: flex;
+        gap: 2rem;
+        border-radius: 25px;
+    }
+
+    .buttons {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .calculator,
+    .result {
+        flex: 1;
+    }
+    .result {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .reset {
+        margin-top: auto;
+    }
+    
+}

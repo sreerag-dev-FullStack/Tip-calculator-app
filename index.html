@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Tip calculator app</title>
+</head>
+<body>
+    <img class="logo" src="images/logo.svg" alt="">
+
+     <main class="card">
+
+        <!-- calculator -->
+
+      <section class="calculator">
+      
+        <p class="tip">Bill</p>
+
+      <div class="input-box">
+
+        <img class="doller-icon" src="images/icon-dollar.svg" alt="doller-icon">
+
+        <input class="bill-input" type="number" placeholder="0">
+
+      </div>
+    
+    <p class="tip">Select Tip %</p>
+    
+    <section class="buttons">
+        <button class="btn">5%</button>
+        <button class="btn">10%</button>  
+        <button class="btn">15%</button>
+        <button class="btn">25%</button>
+        <button class="btn">50%</button>
+        <input class="custom" type="number" placeholder="Custom">
+    </section>
+
+    <p class="tip">Number of People <span class="no-zero">Can't be zero</span></p>
+
+    <div class="input-box">
+
+      <img class="icon-person" src="images/icon-person.svg" alt="icon-person">
+
+      <input class="num-of-people" type="number" placeholder="0">
+
+    </div>
+
+    </section>
+
+
+    <section class="result">
+
+    <div class="result-row">
+      <div>
+        <p class="label">Tip Amount</p>
+        <p class="person">/ person</p>
+      </div>
+
+      <span class="amount-value">$0.00</span>
+      </div>
+
+      <div class="result-row">
+      <div>
+        <p class="label">Total</p>
+        <p class="person">/ person</p>
+      </div>
+
+      <span class="amount-value">$0.00</span>
+    </div>
+
+    <button class="reset">Reset</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
